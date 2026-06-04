@@ -323,6 +323,12 @@ export default function App() {
             <a href="#installations" className="font-semibold text-slate-600 hover:text-brand-blue-600 text-sm transition-colors">
               {lang === "en" ? "Labs & Facilities" : "Laboratoriyalar va inshootlar"}
             </a>
+            <a href="#anticorruption" className="font-semibold text-slate-600 hover:text-brand-blue-600 text-sm transition-colors">
+              {lang === "en" ? "Anti corruption" : "Korrupsiyaga qarshi"}
+            </a>
+            <a href="#vacancy" className="font-semibold text-slate-600 hover:text-brand-blue-600 text-sm transition-colors">
+              {lang === "en" ? "Vacancy" : "Vakansiyalar"}
+            </a>
           </nav>
 
           {/* Quick Action elements */}
@@ -442,6 +448,20 @@ export default function App() {
                 className="text-base font-bold text-slate-700 hover:text-brand-blue-600 py-1"
               >
                 {lang === "en" ? "Media Center" : "Media markaz"}
+              </a>
+              <a
+                href="#anticorruption"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-base font-bold text-slate-700 hover:text-brand-blue-600 py-1"
+              >
+                {lang === "en" ? "Anti corruption" : "Korrupsiyaga qarshi"}
+              </a>
+              <a
+                href="#vacancy"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-base font-bold text-slate-700 hover:text-brand-blue-600 py-1"
+              >
+                {lang === "en" ? "Vacancy" : "Vakansiyalar"}
               </a>
               <a
                 href="#contacto"
