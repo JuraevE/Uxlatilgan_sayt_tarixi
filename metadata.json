@@ -1,0 +1,6 @@
+{
+  "name": "CENER Cloner",
+  "description": "Interactive full-stack replica of the National Renewable Energy Centre (CENER) of Spain, featuring active energy sandbox estimations, bilingual toggle (ES/EN), and a server-side Gemini-powered smart energy chatbot based on LEA & BIO2C test labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
