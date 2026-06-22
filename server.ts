@@ -104,14 +104,14 @@ app.post("/api/chat", async (req, res) => {
 
 // API Route for energy assessment parameters lookup
 app.get("/api/energy-rates", (req, res) => {
-  // Returns representative regional renewable potentials for Spanish cities (CENER Solar/Wind databases)
+  // Returns representative regional renewable potentials for Uzbekistan cities
   res.json({
-    pamplona: { wind: 6.2, solar: 1350, biomass: 80 },
-    madrid: { wind: 4.1, solar: 1650, biomass: 50 },
-    sevilla: { wind: 3.2, solar: 1900, biomass: 60 },
-    barcelona: { wind: 4.8, solar: 1450, biomass: 40 },
-    zaragoza: { wind: 7.2, solar: 1550, biomass: 75 },
-    bilbao: { wind: 5.5, solar: 1150, biomass: 90 },
+    toshkent: { wind: 3.2, solar: 1550, biomass: 75 },
+    samarqand: { wind: 4.2, solar: 1650, biomass: 65 },
+    buxoro: { wind: 5.8, solar: 1900, biomass: 30 },
+    nukus: { wind: 7.5, solar: 1800, biomass: 25 },
+    andijon: { wind: 2.5, solar: 1450, biomass: 95 },
+    navoiy: { wind: 6.5, solar: 1850, biomass: 40 },
   });
 });
 

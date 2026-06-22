@@ -1,0 +1,218 @@
+
+--- ppt/slides/slide1.xml ---
+
+ENERGIYA SAMARADORLIK,
+ENERGIYA TEJAMKORLIK VA
+ENERGIYA AUDITI LABORATORIYASI
+2026-YIL 1-YARIM YILLIK HISOBOT
+Laboratoriya mudiri:  E.T. Jo'rayev
+
+--- ppt/slides/slide2.xml ---
+
+LABORATORIYA HAQIDA MA'LUMOT
+Tashkiliy tarkib va maqsad
+Xodimlar
+3 nafar
+1 to'liq stavka
+2 o'rindosh
+Stajer-tadqiqotchi
+1 nafar
+Asosiy yo'nalishlar: xalqaro hamkorlik • SI modellari tahlili • ENPASS raqamlashtirish • Big Data platformasi • Agrovoltaika • Quyosh issiqxonasi modellashtirish • Issiqlik nasos tizimlari
+
+--- ppt/slides/slide3.xml ---
+
+ILMIY TADQIQOT: MAQSAD VA VAZIFALAR
+11 ta strategik yo'nalish
+01
+Xalqaro hamkorlik va qo'shma ilmiy loyihalar
+02
+Binolarda energiya iste'molini SI orqali optimallashtirish
+03
+ENPASS energiya pasportlari tizimini raqamlashtirish
+04
+Ilmiy-tadqiqot ishlarini tizimli rivojlantirish
+05
+Milliy Big Data platformasini ishlab chiqish
+06
+Issiqlik nasosvа elektr energiyasi texnologiyalarini joriy etish
+07
+Agrovoltaika tizimlarini texnik-iqtisodiy baholash
+08
+Server infratuzilmasi va texnik bazani shakllantirish
+09
+Dasturiy ta'minot ishlab chiqish (II yarim yillik)
+10
+Xodimlar malakasini oshirish
+11
+Quyosh issiqxonasini loyihalash va modellashtirish
+
+--- ppt/slides/slide4.xml ---
+
+NASHRLAR VA ILMIY NATIJALAR
+2026-yil 1-yarim yillik
+4
+Jami
+maqolalar
+2
+Scopus
+maqolalari
+2
+OAK tavsiya
+etilgan
+1
+Xalqaro
+konferensiya
+Scopus
+Rashidov et al. Cavitation and Abrasive Erosion in Energy-Efficient Pumping. ICCHWR-2026, pp.299-305.
+Scopus
+Juraev E., Halimov A. et al. PCM application in solar greenhouse drying. Atlantis Press. DOI:10.2991/978-94-6239-668-5_6
+OAK
+Xudaynazarov A., Ishanov J., Juraev E. PV tizimlarini energosistеmaga integratsiya. Alt.Energetika, 2026.
+OAK
+Juraev E. et al. ML modellari: parafin mumi issiqlik xossalari prognozi. O'z.agrar fani xabarnomasi 3/2(27) 2026.
+
+--- ppt/slides/slide5.xml ---
+
+XALQARO HAMKORLIK
+Yo'nalish 1 – bajarildi
+ADA University (Ozarbayjon)
+Qayta tiklanuvchi energiya va energiya audit tizimlarida raqamli texnologiyalar
+Data Analytics va SI modellari orqali jarayonlarni optimallashtirish
+Xalqaro grant loyihalarida birgalikda ishtirok etish
+Neyron tarmoq modellari: energiya tejamkor qurilmalar bashorati
+Web of Science / Scopus jurnallarida qo'shma maqolalar chop etish
+Erishilgan natijalar
+Memorandumlar tayyorlandi
+Grant arizalari boshlandi
+Xalqaro konferensiyalarda ishtirok
+Holat
+✓ Ijro etildi
+Xalqaro hamkorlik tarmog'i kengaytirildi
+
+--- ppt/slides/slide6.xml ---
+
+SUN'IY INTELLEKT MODELLARI TAHLILI
+Yo'nalishlar 2 va 3
+Yo'nalish 2 – Binolarda energiya SI
+Regressiya, mashinali o'rganish,
+chuqur o'rganish algoritmlari tahlili
+Prognozlash aniqligi va hisoblash
+samaradorligi baholandi
+Python + TensorFlow prototype
+ishlab chiqildi
+Ilmiy maqola nashrga tavsiya etildi
+Yo'nalish 3 – ENPASS raqamlashtirish
+ENPASS platformasi funksiyalari
+chuqur tahlil qilindi
+SI asosida energiya baholash va
+prognozlash modullari boshlandi
+Algoritmik yechimlar va
+dashturiy arxitektura ishlab chiqildi
+Pilot sinovlar rejasi tuzildi
+
+--- ppt/slides/slide7.xml ---
+
+ENERGIYA TEXNOLOGIYALARI BO'YICHA TADQIQOTLAR
+Yo'nalishlar 5, 6, 7
+Big Data Platformasi (Yo'nalish 5)
+Issiqlik tizimlari bo'yicha ma'lumotlar yig'ish va tahlil   •   Milliy Big Data platformasi kontseptual loyihasi ishlab chiqildi   •   Algoritmik asos va analitik xarita uchun ma'lumotlar bazasi yaratildi   •   Scopus, IEEE, Elsevier – maqolalar tayyorlash jarayonida
+Gaz → Issiqlik Nasosi (Yo'nalish 6)
+Gaz asosidagi tizimlarni elektr + issiqlik nasosiga o'tkazish tahlili   •   Modellashtirish va pilot hisob-kitoblar amalga oshirildi   •   Texnik-iqtisodiy yechimlar ishlab chiqish davom etmoqda   •   Noyabr oyiga qadar yakunlanishi rejalashtirilgan
+Agrovoltaika (Yo'nalish 7)
+Xalqaro agrovoltaika tajribasi o'rganildi   •   Quyosh panellari ↔ Q/X mahsuldorligi bog'liqligi modellandi   •   Pilot hisob-kitoblar amalga oshirilmoqda   •   Oktyabr oyiga qadar texnik-iqtisodiy tahlil yakunlanadi
+Yo'nalish 8: Server infratuzilmasi — texnik talablar aniqlandi, server xarid qilish jarayoni boshlandi. Yo'nalish 10: Malaka oshirish treninglari o'tkazildi.
+
+--- ppt/slides/slide8.xml ---
+
+QUYOSH ISSIQXONASI: LOYIHA VA MODELLASHTIRISH
+Yo'nalish 11 – Flagman tadqiqot
+Tizim komponentsiyasi
+01
+Vakuumli quyosh kollektori (200L)
+02
+RT-24 Faza almashinish materiali (PCM)
+03
+Issiqlik nasos tizimi (SAHP)
+04
+DS18B20 sensor monitoring
+05
+Harorat, namlik, CO₂ boshqaruvi
+06
+SI asosida boshqaruv algoritmlari
+Tadqiqot natijalari
+Issiqlik balanslari modellashtirildi
+Pilot hisob-kitoblar yakunlandi
+Raqamli simulyatsiya sinovi o'tkazildi
+Ilmiy maqola tayyorlanmoqda
+
+--- ppt/slides/slide9.xml ---
+
+ISH REJASI BAJARILISHI JADVALI
+2026-yil 1-yarim yillik monitoringi
+№
+Yo'nalish
+Holat
+Natija
+01
+Xalqaro hamkorlik (ADA University)
+✓ Bajarildi
+Memorandumlar, grant arizalari, konferensiya
+02
+SI modellari tahlili (binolar)
+✓ Bajarildi
+Maqola nashrga tavsiya etildi
+03
+ENPASS raqamlashtirish
+⟳ Jarayonda
+Arxitektura va pilot reja tayyor
+04
+Tizimli rivojlantirish
+✓ Bajarildi
+Mentorlik joriy etildi
+05
+Big Data platformasi
+⟳ Jarayonda
+Kontseptual loyiha va ma'lumotlar bazasi
+06
+Issiqlik nasos texnologiyasi
+⟳ Jarayonda
+Texnik-iqtisodiy tahlil boshlandi
+07
+Agrovoltaika tadqiqoti
+⟳ Jarayonda
+Modellashtirish boshlandi
+08
+Server infratuzilmasi
+⟳ Jarayonda
+Texnik talablar aniqlandi
+10
+Malaka oshirish
+✓ Bajarildi
+Kurslar va treninglar o'tkazildi
+11
+Quyosh issiqxonasi modeli
+⟳ Jarayonda
+SI algoritmlar, sensori monitoring
+
+--- ppt/slides/slide10.xml ---
+
+XULOSA
+2026-yil 1-yarim yillik asosiy ko'rsatkichlar
+4
+Ilmiy
+maqola
+2 Scopus + 2 OAK
+11
+Strategik
+yo'nalish
+Faol bajarilmoqda
+3
+Xalqaro
+hamkorlik
+ADA va boshqalar
+100%
+Reja mosligi
+Kalendar rejaga mos
+II YARIM YILLIK REJALASHTIRILGAN ISHLAR
+Server infratuzilmasi to'liq shakllantirish  •  Dasturiy ta'minot ishlab chiqish  •  Agrovoltaika va issiqxona modeli yakunlash  •  Xalqaro reytinglarda ishtirok ta'minlash
+Laboratoriya mudiri: E.T. Jo'rayev  |  QTMiNI – Energetika vazirligi  |  2026
